@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Interactive Task Manager </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container"> 
+    <div class="header">
+        <h1> My Task Manager </h1>
+        <button id="themeBtn"> Night Mode </button>
+    </div>
+
+        <p id="message"> Organize your daily tasks! </p>
+
+        <h2> Add a Task </h2>
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button id="addBtn"> Add Task </button>
+
+        <h2> My Tasks </h2>
+
+        <div class="filters">
+            <button class="filterBtn" data-filter="all"> All </button>
+            <button class="filterBtn" data-filter="active"> Active </button>
+            <button class="filterBtn" data-filter="completed"> Completed </button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <p id="taskCount"> Total tasks: 0 </p>
+
+        <button id="timeBtn"> Show Current Time </button>
+        <p id="timeDisplay"></p>
+
+        <button id="readMoreBtn"> Read More </button>
+        <p id="extraInfo" class="hidden"> This task manager helps you organize your activities. You can add, complete, delete and filter tasks. </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
